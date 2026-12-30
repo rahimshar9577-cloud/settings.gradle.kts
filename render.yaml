@@ -1,0 +1,9 @@
+
+services:
+  - type: web
+    name: my-ai-manager
+    runtime: docker
+    plan: free
+    region: singapore
+    healthCheckPath: /
+    autoDeploy: true
